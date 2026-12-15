@@ -1,6 +1,6 @@
 # A-Ring
 
-A web project for Alluvi Ring and the Alluvi App.
+A web project for Alluvi Ring App.
 
 ## Live deployment
 
